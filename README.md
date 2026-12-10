@@ -1,13 +1,13 @@
 # Serverless-Web-Application-Hosting-using-AWS
 # AWS Static Website Hosting with CloudFront and Serverless Backend Integration
 
-## 📌 Project Overview
+#Project Overview
 
 This project demonstrates how to host a static frontend application using Amazon S3 and Amazon CloudFront while integrating backend functionality through Amazon API Gateway and AWS Lambda.
 
 The objective was to build and test a simple cloud-based application where users can access a frontend through CloudFront and receive a backend response from a Lambda function through API Gateway.
 
-## 🎯 Project Objectives
+#Project Objectives
 
 - Host a static website using Amazon S3.
 - Deliver frontend content through Amazon CloudFront.
@@ -16,7 +16,7 @@ The objective was to build and test a simple cloud-based application where users
 - Establish communication between frontend JavaScript and backend API.
 - Test frontend and backend integration through a browser.
 
-## 🛠️ AWS Services and Technologies
+#AWS Services and Technologies
 
 | Service | Purpose |
 |---|---|
@@ -27,7 +27,7 @@ The objective was to build and test a simple cloud-based application where users
 | AWS IAM | Permissions and access management |
 | HTML, CSS, JavaScript | Frontend development |
 
-## 🏗️ Architecture and Workflow
+#Architecture and Workflow
 
 1. Created an Amazon S3 bucket and uploaded the `index.html` frontend file.
 2. Configured Amazon CloudFront to serve the frontend application.
@@ -38,38 +38,38 @@ The objective was to build and test a simple cloud-based application where users
 7. Connected the frontend JavaScript to the backend API endpoint.
 8. Tested the complete application through the CloudFront distribution URL.
 
-## ⚙️ Implementation Details
+#Implementation Details
 
-### 1. Amazon S3 Configuration
+#1. Amazon S3 Configuration
 - Created an S3 bucket.
 - Uploaded the frontend `index.html` file.
 - Used S3 to store the static website content.
 
-### 2. Amazon CloudFront Configuration
+#2. Amazon CloudFront Configuration
 - Created a CloudFront distribution.
 - Configured the S3 origin.
 - Set the default root object to `index.html`.
 - Accessed the frontend through the CloudFront distribution URL.
 
-### 3. Amazon API Gateway Configuration
+#3. Amazon API Gateway Configuration
 - Created an API Gateway API.
 - Configured the backend API integration.
 - Configured the deployment stage.
 - Verified the API endpoint response.
 
-### 4. AWS Lambda Configuration
+#4. AWS Lambda Configuration
 - Created a Lambda function for backend processing.
 - Integrated the function with API Gateway.
 - Returned a successful response to frontend requests.
 
-### 5. CORS Configuration
+#5. CORS Configuration
 Configured CORS to allow the frontend application to communicate with the backend API.
 
 - Allowed Origin: Frontend S3 website origin
 - Allowed Methods: GET and OPTIONS
 - Allowed Headers: Content-Type
 
-## 🧪 Testing and Results
+#Testing and Results
 
 Successfully verified the following:
 
@@ -79,13 +79,13 @@ Successfully verified the following:
 - Lambda integration worked through API Gateway.
 - Frontend successfully displayed the backend response without requiring a page reload.
 
-### Successful Backend Response
+#Successful Backend Response
 
 "Success! Your frontend is connected to AWS Lambda through API Gateway and CloudFront."
 
 **Result:** Successfully demonstrated frontend and serverless backend integration using AWS services.
 
-## 📚 Key Learnings
+#Key Learnings
 
 - Static website hosting with Amazon S3.
 - Content delivery using Amazon CloudFront.
@@ -95,7 +95,7 @@ Successfully verified the following:
 - Frontend and backend communication.
 - AWS console configuration and troubleshooting.
 
-## 🚀 Future Improvements
+#Future Improvements
 
 - Automate deployment using GitHub Actions.
 - Implement infrastructure provisioning using Terraform.
@@ -103,7 +103,7 @@ Successfully verified the following:
 - Configure CloudWatch monitoring and logging.
 - Implement automated application testing.
 
-## 👩‍💻 Author
+#Author
 
 Cloud & DevOps Engineering Practice Project
 
