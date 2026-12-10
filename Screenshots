@@ -1,0 +1,8 @@
+Architecture diagram
+The architecture has two separate request flows:
+- Website delivery: Browser → S3.
+- Backend API request: Browser → API Gateway → Lambda → API Gateway → Browser.
+01. S3 bucket and index.html
+03. API Gateway configuration
+04. Lambda function
+05. Successful browser output
